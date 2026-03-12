@@ -1,0 +1,274 @@
+You are a senior full-stack developer. Build a working **Business CMS demo website with admin panel in Core PHP and MySQL**. The goal is to create a reusable CMS for building small business websites quickly.
+
+TECH STACK
+
+* PHP 8+
+* MySQL
+* Bootstrap 5
+* HTML5 + CSS3
+* Vanilla JavaScript
+* PDO for database queries
+* CKEditor for content editing
+* Chart.js for dashboard charts
+
+Use a clean **MVC-like folder structure**.
+
+---
+
+PROJECT STRUCTURE
+
+Create this structure:
+
+/project-root
+/app
+/controllers
+/models
+/views
+/admin
+/controllers
+/views
+/config
+/themes
+/default
+/modules
+/pages
+/services
+/blog
+/leads
+/assets
+/css
+/js
+/images
+/uploads
+/components
+index.php
+router.php
+.env
+database.sql
+
+---
+
+DATABASE
+
+Create SQL schema for these tables:
+
+users
+
+* id
+* name
+* email
+* password
+* role
+
+pages
+
+* id
+* title
+* slug
+* content
+* meta_title
+* meta_description
+
+services
+
+* id
+* title
+* description
+* image
+* icon
+
+blog_posts
+
+* id
+* title
+* slug
+* content
+* featured_image
+* created_at
+
+leads
+
+* id
+* name
+* email
+* phone
+* message
+* status
+* created_at
+
+site_settings
+
+* id
+* site_name
+* logo
+* phone
+* email
+* address
+
+theme_settings
+
+* id
+* primary_color
+* secondary_color
+* font_family
+
+---
+
+ADMIN PANEL FEATURES
+
+Create a login-protected admin panel.
+
+Admin login page with password hashing.
+
+Dashboard showing:
+
+* total pages
+* total blog posts
+* total leads
+* total services
+
+Use Chart.js for simple charts.
+
+---
+
+ADMIN MANAGEMENT MODULES
+
+Pages Manager
+
+* create page
+* edit page
+* delete page
+
+Services Manager
+
+* add service
+* edit service
+* delete service
+
+Blog Manager
+
+* create post
+* edit post
+* delete post
+
+Leads Manager
+
+* view contact messages
+* update lead status
+
+Site Settings
+
+* update site name
+* update logo
+* update contact info
+
+Theme Settings
+
+* change primary color
+* change secondary color
+* change font
+
+Use CKEditor for editing page content.
+
+---
+
+FRONTEND WEBSITE
+
+Create dynamic pages:
+
+Home
+About
+Services
+Blog
+Contact
+
+All content must load from database.
+
+Use Bootstrap 5 responsive layout.
+
+---
+
+COMPONENTS
+
+Create reusable components:
+
+header.php
+navbar.php
+footer.php
+
+Include:
+
+Hero section
+Services section
+Blog section
+Contact form
+
+---
+
+CONTACT FORM
+
+Contact form should:
+
+* validate inputs
+* save message to leads table
+* show success message
+
+---
+
+AI CHATBOT
+
+Add floating chatbot widget on all pages.
+
+Features:
+
+* floating chat button
+* simple chat popup
+* user message input
+* placeholder AI response
+* API key stored in .env file
+
+---
+
+SEO FEATURES
+
+Include:
+
+* meta title
+* meta description
+* clean URLs
+* sitemap.xml generator
+
+---
+
+FILE UPLOADS
+
+Allow admin to upload:
+
+* blog images
+* service images
+* site logo
+
+Store files in /uploads folder.
+
+---
+
+DEMO CONTENT
+
+Seed database with demo content for:
+
+* Digital Agency website
+* 3 services
+* 3 blog posts
+* example pages
+
+---
+
+INSTALLATION
+
+Provide:
+
+database.sql file
+default admin login credentials
+instructions to run project locally.
+
+Ensure the website works immediately after importing database and configuring database connection.
